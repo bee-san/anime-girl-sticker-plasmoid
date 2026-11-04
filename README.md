@@ -1,5 +1,7 @@
 # Anime Girl Sticker Plasmoid
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Transparent Plasma 6 desktop widget that displays one user-selected PNG or WebP image without a widget frame, so a character can appear to stand directly on the desktop.
 
 ## Install
